@@ -1,0 +1,20 @@
+import os
+
+base_path = r"data\India_Rural_Medical_Imaging\Knee"
+folders = ['train', 'val', 'test']
+
+print("India-MedScan-3D: Dataset Summary")
+print("-" * 35)
+
+for folder in folders:
+    folder_path = os.path.join(base_path, folder)
+    if os.path.exists(folder_path):
+        print(f"\n Sector: {folder.upper()}")
+        # Check subfolders (0, 1, 2, 3, 4)
+        for grade in sorted(os.listdir(folder_path)):
+            grade_path = os.path.join(folder_path, grade)
+            if os.path.isdir(grade_path):
+                count = len(os.listdir(grade_path))
+                print(f"   KL Grade {grade}: {count} images")
+
+print("\n Exploration complete. Ready for preprocessing.")

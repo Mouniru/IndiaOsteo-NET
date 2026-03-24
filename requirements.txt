@@ -1,0 +1,20 @@
+# Core AI Framework
+torch
+torchvision
+torchaudio
+
+# Medical Data Handling
+nibabel>=2.4.1
+scipy>=1.1.0
+
+# Image Processing & UI
+gradio
+opencv-python
+numpy
+scikit-learn
+seaborn
+matplotlib
+
+# Utilities
+pip>=9.0.1
+argparse
